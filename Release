@@ -1,16 +1,18 @@
-Origin: CPU智能温控源
-Label: 木子清风源
+Origin: qq391160
+Label: 木子清风
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
-Description: CPU智能温控 / PullOver Plus
+Description: 木子为李，清风自来。
+SileoDepiction: https://qq391160.github.io/repo/source.json
+Date: Mon, 07 Dec 2026 11:01:09 UTC
 MD5Sum:
- 5946d4aa4fda90f040dca42a7286bcd4 23186 Packages
- 12f8ca455fa9b4a7baede598da761adb 2932 Packages.bz2
- 0a48c1438da5bdb2c153c953b60ba306 2728 Packages.gz
+ e7229d420795d9497227e377bd7c2fae 25334 Packages
+ a94153b93a3458df8f83fabe9dbf4241 3090 Packages.bz2
+ f94e77b5a2837f4aeb567114e5b42879 2903 Packages.gz
 SHA256:
- 50c33bae186b120a934f9b2ce87a3c14378192fbf71a9a16baacfe0cba050a58 23186 Packages
- 2621fa63249f0d73170133a0287097c49af4af48a8f979fdd4a1f8231738cdc7 2932 Packages.bz2
- a65dabc4f8b58ae468391fc5d2e6eda0f84d3849f38a9e2ae9210affe11b5ab4 2728 Packages.gz
+ 352210a27f1f496b85213ffcb0f9ddf08b32d5ff8081c9a2fed6e026dc7c2a85 25334 Packages
+ 9816eb14f9c19328e2cbbc1fdc42c47846ecb617bbb9640e0245478008acf5bb 3090 Packages.bz2
+ 328c9bb952dbf1529fba2fc469fd48795bd9de63f900ed371ebd6b6bbca23574 2903 Packages.gz
