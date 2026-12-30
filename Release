@@ -7,12 +7,12 @@ Architectures: iphoneos-arm64 iphoneos-arm64e iphoneos-arm
 Components: main
 Description: 木子为李，清风自来。
 SileoDepiction: https://qq391160.github.io/repo/source.json
-Date: Fri, 25 Dec 2026 18:54:35 GMT
+Date: Wed, 30 Dec 2026 04:50:41 UTC
 MD5Sum:
- b48f60e4d522049fdca31182a8280a44 34306 Packages
- 27ad082641ac87787a2bedb6c2b21352 3717 Packages.bz2
- ee76d7d18eb717672c32901cf2c81d21 3634 Packages.gz
+ 6072f681319fb036d676830a2d9514c7 36640 Packages
+ c14a51a719d1105d28e493a3177c8e53 3804 Packages.bz2
+ c53fef9a1578c630eb2b2b800972b46e 3810 Packages.gz
 SHA256:
- d23f7521663d6ce5c6340a48c85ab6816a0064bb80a30fd1d1d8ccb348088a03 34306 Packages
- cb41e2166535d157b0f3145c736b2ef875e3e4a4f5fc3e4c0eeee55436093860 3717 Packages.bz2
- ab50e8055ed337e2c688e397201d01cfa65b45cb5642374bd35e1154a42d425a 3634 Packages.gz
+ 9c74118ba3e61692fc96328b23f89c3227cbd9102691a513388226ed6d53cb9c 36640 Packages
+ 8dafb0e7a925bd073783edc32f705b0c1300c13f38df3b370ccf08d009156a9a 3804 Packages.bz2
+ 9c31a680ec6ff3b80b78d3aa6e76479a51ad9de62aca57ace61007f32000d327 3810 Packages.gz
